@@ -12,12 +12,8 @@
     h1 { margin: .2em 0; font-size: clamp(3rem, 10vw, 6rem); line-height: 1; letter-spacing: -.07em; }
     p { max-width: 36rem; line-height: 1.65; color: #c0d2d3; }
     .label { color: #9ae7c8; font-weight: 650; }
-    summary { display: inline-block; margin-top: 1rem; padding: .8rem 1.15rem; border-radius: .4rem; background: #9ae7c8; color: #10231d; font-weight: 700; cursor: pointer; list-style: none; }
-    summary::-webkit-details-marker { display: none; }
-    summary:focus-visible { outline: 3px solid white; outline-offset: 4px; }
-    #access { max-width: 36rem; margin-top: 1rem; padding: 1rem 1.2rem; border: 1px solid #4a6467; border-radius: .4rem; }
-    #access h2 { margin: 0; font-size: 1.2rem; }
-    #access p { margin: .5rem 0 0; }
+    a { display: inline-block; padding: .8rem 1.15rem; border-radius: .4rem; background: #9ae7c8; color: #10231d; font-weight: 700; text-decoration: none; }
+    a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
   </style>
 </head>
 <body>
@@ -25,13 +21,8 @@
     <p class="label">Invitation-only internal test</p>
     <h1>MetalensBot</h1>
     <p>Specify a metalens, review its simulated optical performance, and export the layout as a GDSII file.</p>
-    <details>
-      <summary>Enter MetalensBot</summary>
-      <section id="access" aria-labelledby="access-title">
-        <h2 id="access-title">Online access is in preparation</h2>
-        <p>This page will link to the invitation sign-in when the public workbench is ready.</p>
-      </section>
-    </details>
+    <p>Online workbench access is being set up.</p>
+    <a href="./status.html">Check workbench status</a>
   </main>
 </body>
 </html>
