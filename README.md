@@ -1,3 +1,3 @@
 # MetalensBot
 
-This repository contains the public landing page for MetalensBot. Access to the optical design workbench is by invitation. Use the private workbench address and access code supplied with your invitation.
+This repository hosts the public landing page for MetalensBot. Select **Enter MetalensBot** and enter your name to start a workbench session in your browser.
