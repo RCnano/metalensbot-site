@@ -4,22 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Workbench status · MetalensBot</title>
-  <style>
-    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101b22; color: #f1f7f4; }
-    body { margin: 0; }
-    main { max-width: 43rem; margin: 0 auto; padding: clamp(4rem, 13vh, 9rem) 1.5rem 4rem; }
-    h1 { font-size: clamp(2.25rem, 8vw, 4rem); line-height: 1.1; }
-    p { max-width: 36rem; line-height: 1.65; color: #c0d2d3; }
-    a { color: #9ae7c8; }
-    a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
-  </style>
+  <link rel="stylesheet" href="./theme.css">
 </head>
 <body>
-  <main>
+  <header class="site-header">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>MetalensBot</a>
+  </header>
+  <main class="status-page">
     <h1>Workbench status</h1>
     <p>Open the workbench to check availability and start a session with your name.</p>
-    <p><a href="https://metalensbot.taileb3630.ts.net/">Enter MetalensBot</a></p>
-    <p><a href="./">Back to MetalensBot</a></p>
+    <a class="enter" href="https://metalensbot.taileb3630.ts.net/">Enter MetalensBot <span aria-hidden="true">→</span></a>
   </main>
 </body>
 </html>

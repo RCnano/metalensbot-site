@@ -2,27 +2,25 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10121b">
   <meta name="description" content="MetalensBot is an optical design workbench in beta.">
   <title>MetalensBot</title>
-  <style>
-    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101b22; color: #f1f7f4; }
-    body { margin: 0; }
-    main { max-width: 43rem; margin: 0 auto; padding: clamp(4rem, 13vh, 9rem) 1.5rem 4rem; }
-    h1 { margin: .2em 0; font-size: clamp(3rem, 10vw, 6rem); line-height: 1; letter-spacing: -.07em; }
-    p { max-width: 36rem; line-height: 1.65; color: #c0d2d3; }
-    .label { color: #9ae7c8; font-weight: 650; }
-    a { display: inline-block; padding: .8rem 1.15rem; border-radius: .4rem; background: #9ae7c8; color: #10231d; font-weight: 700; text-decoration: none; }
-    a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
-  </style>
+  <link rel="stylesheet" href="./theme.css">
 </head>
 <body>
-  <main>
-    <p class="label">Beta</p>
-    <h1>MetalensBot</h1>
-    <p>Specify a metalens, review its simulated optical performance, and export the layout as a GDSII file.</p>
-    <p>Enter your name to start a session on this browser.</p>
-    <a href="https://metalensbot.taileb3630.ts.net/">Enter MetalensBot</a>
+  <header class="site-header">
+    <span class="brand"><span class="mark" aria-hidden="true"></span>MetalensBot</span>
+    <span class="beta">Beta workbench</span>
+  </header>
+  <main class="hero">
+    <div class="hero-copy">
+      <h1>Design a metalens</h1>
+      <p>Define your optical targets in chat, inspect the simulated focus, and export a GDSII layout.</p>
+      <a class="enter" href="https://metalensbot.taileb3630.ts.net/">Enter MetalensBot <span aria-hidden="true">→</span></a>
+      <p class="session-note">Enter your name to start a session on this browser.</p>
+    </div>
+    <div class="lens-pattern" aria-hidden="true"></div>
   </main>
 </body>
 </html>
